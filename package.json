@@ -1,0 +1,12 @@
+{
+  "name": "doc-so-tien",
+  "version": "1.0.0",
+  "description": "Vietnamese amount in words (đọc số tiền thành chữ) + English amount in words for VND/USD/EUR. Zero dependencies. Engine of docso.co",
+  "type": "module",
+  "main": "docso.js",
+  "exports": { ".": "./docso.js", "./en": "./docso-en.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["vietnamese", "number-to-words", "amount-in-words", "doc-so-tien", "vnd", "excel", "vba", "google-sheets"],
+  "homepage": "https://docso.co",
+  "license": "MIT"
+}
